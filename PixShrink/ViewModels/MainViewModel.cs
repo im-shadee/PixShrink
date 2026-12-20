@@ -59,7 +59,7 @@ public partial class MainViewModel : ViewModelBase
     private int _deflateLevel = 9;
 
     [ObservableProperty, NotifyPropertyChangedFor(nameof(IsDitherWarningVisible))]
-    private double _dither = 1.0;
+    private double _dither = 0.0;
 
     [ObservableProperty, NotifyCanExecuteChangedFor(nameof(ClearInputFilesCommand))]
     [NotifyPropertyChangedFor(nameof(CanStartCompression)), NotifyPropertyChangedFor(nameof(CanRemoveSelected))]
