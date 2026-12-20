@@ -35,9 +35,8 @@ jobs:
           echo "is_prerelease=$IS_PRERELEASE" >> $GITHUB_OUTPUT
 
       - name: Download Artifacts from Full Build
-        uses: dawidd6/action-download-artifact@v3
+        uses: dawidd6/action-download-artifact@v6
         with:
-          # This must exactly match the filename of your Step 2 workflow file
           workflow: 2-full-build.yml 
           # Automatically grabs the artifacts from the most recent successful run
           workflow_conclusion: success 
