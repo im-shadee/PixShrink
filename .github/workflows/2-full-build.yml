@@ -39,7 +39,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12.10'
+          python-version: '3.12'
 
       - name: Build Python Helper
         run: python -m pip install --upgrade pip; pip install -r pngopt/requirements.txt; pip install pyinstaller; pyinstaller --onefile --hidden-import=_cffi_backend pngopt/pngopt.py --name ${{ matrix.python_artifact }}
